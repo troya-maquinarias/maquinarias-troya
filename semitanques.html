@@ -15,6 +15,83 @@
     <link rel="stylesheet" href="estilo.css">
 <link rel="icon" type="image/png" href="Imagenes/favicon.png">
 
+
+<style>
+/* Tarjeta de consulta reutilizada en todas las categorías con unidades publicadas */
+.grid-maquinas,
+.jaulas-grid,
+.grilla-embolsadoras,
+.grilla-camiones {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+    gap: 24px;
+    align-items: stretch;
+}
+.consulta-categoria-card {
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 100%;
+    padding: 38px 30px;
+    border: 1px solid #dce6e1;
+    border-radius: 14px;
+    background: #f5f8f6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #243b34;
+}
+.consulta-categoria-icono {
+    width: 66px;
+    height: 66px;
+    margin-bottom: 18px;
+    border-radius: 50%;
+    background: #e4f0eb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 29px;
+}
+.consulta-categoria-card h3 {
+    margin: 0 0 12px;
+    color: #111c19;
+    font-size: 25px;
+    line-height: 1.2;
+    font-weight: 750;
+}
+.consulta-categoria-card p {
+    max-width: 430px;
+    margin: 0 0 26px;
+    color: #68736f;
+    font-size: 15px;
+    line-height: 1.65;
+}
+.consulta-categoria-boton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    min-height: 48px;
+    padding: 0 24px;
+    border-radius: 7px;
+    background: #16847f;
+    color: #fff !important;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none !important;
+    transition: background .2s ease, transform .2s ease;
+}
+.consulta-categoria-boton:hover {
+    background: #116e69;
+    transform: translateY(-1px);
+}
+@media (max-width: 640px) {
+    .consulta-categoria-card { padding: 32px 22px; }
+    .consulta-categoria-card h3 { font-size: 22px; }
+}
+</style>
+
 </head>
 
 <body class="pagina-categoria">
@@ -96,6 +173,17 @@
                         <a href="semitanque-dipolvere.html" class="boton-ficha-camion">Ver ficha <span>→</span></a>
                     </div>
                 </article>
+
+<div class="consulta-categoria-card">
+    <div class="consulta-categoria-icono" aria-hidden="true">🚜</div>
+    <h3>¿Buscás semitanques?</h3>
+    <p>Puede que tengamos opciones que todavía no publicamos en la web. Consultanos por disponibilidad y te ayudamos a encontrar lo que necesitás.</p>
+    <a class="consulta-categoria-boton" href="https://wa.me/5492392407678?text=Hola%20Maquinarias%20Troya%2C%20estoy%20buscando%20semitanques%20y%20quisiera%20consultar%20por%20disponibilidad." target="_blank" rel="noopener noreferrer">
+        Consultar por WhatsApp <span aria-hidden="true">→</span>
+    </a>
+</div>
+
+
             </div>
 
         </section>

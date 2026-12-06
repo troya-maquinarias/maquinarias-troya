@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -12,15 +11,40 @@
         content="Maquinarias Troya. Compra, venta y reparación de maquinaria agrícola, vial y camiones."
     >
 
-    
-<link rel="icon" type="image/png" href="Imagenes/favicon.png">
-
-
     <link rel="stylesheet" href="estilo.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+
+<style>
+/* Ford Cargo vendido: distintivo de operación concretada */
+.producto-ford-vendido { border: 1.5px solid #a52d32 !important; }
+.producto-ford-vendido .producto-imagen { position: relative; overflow: hidden; }
+.producto-ford-vendido .producto-imagen::after {
+    content: ""; position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(10,20,17,.05), rgba(10,20,17,.18));
+    pointer-events: none;
+}
+.producto-etiqueta-vendido {
+    position: absolute; z-index: 2; left: 16px; top: 50%;
+    transform: translateY(-50%) rotate(-7deg);
+    padding: 9px 22px; border-radius: 999px;
+    background: #8f171b; color: #fff;
+    font-size: 17px; font-weight: 900; letter-spacing: .07em;
+    box-shadow: 0 4px 14px rgba(0,0,0,.24);
+}
+.producto-estado-vendido {
+    display: block; margin: 12px 0 10px; padding: 10px 12px;
+    border-radius: 8px; background: #fbe3e0; color: #972326 !important;
+    font-weight: 900; text-transform: uppercase; letter-spacing: .035em;
+}
+.producto-ford-vendido .boton-consultar {
+    background: #f0f2f1 !important; color: #173b32 !important;
+    border: 1px solid #cbd8d2;
+}
+</style>
 
 </head>
-
 
 <body>
 
@@ -243,11 +267,6 @@
     <!-- EL RESTO DE LAS CATEGORÍAS, DENTRO DE VER CATEGORÍAS -->
     <div class="categorias-ocultas" id="categoriasOcultas" hidden>
 
-        <a href="semitanques.html" class="categoria-icono">
-            <span class="icono-lineal"><img src="Imagenes/categorias/semitanques.png" alt=""></span>
-            <span>Semitanques</span>
-        </a>
-
         <a href="semirremolques.html" class="categoria-icono">
             <span class="icono-lineal"><img src="Imagenes/categorias/semirremolques.png" alt=""></span>
             <span>Semirremolques</span>
@@ -318,6 +337,11 @@
             <span>Moledoras</span>
         </a>
 
+        <a href="semitanques.html" class="categoria-icono">
+            <span class="icono-lineal"><img src="Imagenes/categorias/semitanques.png" alt=""></span>
+            <span>Semitanques</span>
+        </a>
+
         <a href="bateas.html" class="categoria-icono">
             <span class="icono-lineal"><img src="Imagenes/categorias/bateas.png" alt=""></span>
             <span>Bateas</span>
@@ -378,15 +402,16 @@
             <div class="productos">
 
                 <!-- FORD CARGO 1722E + HELVÉTICA -->
-                <article class="producto" role="link" tabindex="0" style="cursor: pointer;" onclick="window.location.href='ford-cargo-1722.html'" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();window.location.href='ford-cargo-1722.html'}">
+                <article class="producto producto-ford-vendido" role="link" tabindex="0" style="cursor: pointer;" onclick="window.location.href='ford-cargo-1722.html'" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();window.location.href='ford-cargo-1722.html'}">
                     <div class="producto-imagen">
                         <img src="Imagenes/camion-ford-1722e-1.jpg" alt="Ford Cargo 1722E año 2010 con acoplado Helvética" loading="lazy">
                         <span class="producto-categoria azul">CAMIONES</span>
+                        <span class="producto-etiqueta-vendido">✓ VENDIDO</span>
                     </div>
                     <div class="producto-info">
                         <h3>Ford Cargo 1722E + Helvética</h3>
                         <p class="producto-detalle">Año 2010 · 650.000 km · Acoplado año 1998</p>
-                        <p class="producto-precio">$70.000.000</p>
+                        <p class="producto-precio producto-estado-vendido">✓ UNIDAD VENDIDA</p>
                         <a href="ford-cargo-1722.html" class="boton-consultar">Ver detalles →</a>
                     </div>
                 </article>
@@ -394,11 +419,11 @@
                 <!-- EMBOLSADORA ASCANELLI -->
                 <article class="producto" role="link" tabindex="0" style="cursor: pointer;" onclick="window.location.href='embolsadora-ascanelli-ficha.html'" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();window.location.href='embolsadora-ascanelli-ficha.html'}">
                     <div class="producto-imagen">
-                        <img src="Imagenes/embolsadora_ascanelli/embolsadora-ascanelli-1.jpg" alt="Embolsadora Ascanelli GRUB 9 pies año 2024" loading="lazy">
+                        <img src="Imagenes/embolsadora_ascanelli/embolsadora-ascanelli-1.jpg" alt="Embolsadora Ascanelli GRUB 5 pies año 2024" loading="lazy">
                         <span class="producto-categoria naranja">EMBOLSADORAS</span>
                     </div>
                     <div class="producto-info">
-                        <h3>Ascanelli GRUB 9 pies</h3>
+                        <h3>Ascanelli GRUB 5 pies</h3>
                         <p class="producto-detalle">Año 2024 · Casi sin uso · 2 bolsones realizados</p>
                         <p class="producto-precio">US$ 15.000</p>
                         <a href="embolsadora-ascanelli-ficha.html" class="boton-consultar">Ver detalles →</a>
@@ -415,7 +440,7 @@
                         <h3>Semijaula Hermann doble piso</h3>
                         <p class="producto-detalle">Año 2014 · Largo aproximado 15,70 m</p>
                         <p class="producto-precio">$52.000.000</p>
-                        <a href="semijaula-hermann-2014-final.html" class="boton-consultar">Ver detalles →</a>
+                        <a href="semijaula-hermann-2014.html" class="boton-consultar">Ver detalles →</a>
                     </div>
                 </article>
 
@@ -742,99 +767,62 @@
         .getElementById("campoBusqueda")
         .addEventListener("keydown", function(evento) {
 
-            if (evento.key !== "Enter") {
-                return;
-            }
+            if (evento.key !== "Enter") return;
 
+            // Normaliza mayúsculas, tildes y espacios para evitar
+            // que una misma búsqueda falle por diferencias de escritura.
             const busqueda = this.value
                 .toLowerCase()
-                .trim();
+                .normalize("NFD")
+                .replace(/[\u0300-\u036f]/g, "")
+                .trim()
+                .replace(/\s+/g, " ");
 
+            if (!busqueda) return;
 
-            /* TRACTORES */
+            const categoriasBusqueda = [
+                { pagina: "tractores.html", palabras: ["tractor", "tractores"] },
+                { pagina: "camiones.html", palabras: ["camion", "camiones", "ford cargo"] },
+                { pagina: "acoplados.html", palabras: ["acoplado", "acoplados"] },
+                { pagina: "jaulas.html", palabras: ["jaula", "jaulas", "semijaula", "semijaulas"] },
+                { pagina: "tolvas.html", palabras: ["tolva", "tolvas"] },
+                { pagina: "mixers.html", palabras: ["mixer", "mixers", "mezclador", "mezcladores"] },
+                { pagina: "vial.html", palabras: ["vial", "excavadora", "excavadoras", "retroexcavadora", "retroexcavadoras", "retropala", "retro pala", "motoniveladora", "motoniveladoras", "autoelevador", "autoelevadores", "minicargadora", "minicargadoras", "pala cargadora", "pala cargadoras", "pala michigan", "terminadora de asfalto"] },
+                { pagina: "embolsadoras.html", palabras: ["embolsadora", "embolsadoras"] },
+                { pagina: "pulverizadoras.html", palabras: ["pulverizadora", "pulverizadoras"] },
+                { pagina: "semirremolques.html", palabras: ["semirremolque", "semirremolques"] },
+                { pagina: "semitanques.html", palabras: ["semitanque", "semitanques"] },
+                { pagina: "bateas.html", palabras: ["bateas", "batea"] },
+                { pagina: "casillas.html", palabras: ["casilla", "casillas"] },
+                { pagina: "cosechadoras.html", palabras: ["cosechadora", "cosechadoras"] },
+                { pagina: "desmalezadoras.html", palabras: ["desmalezadora", "desmalezadoras"] },
+                { pagina: "elevadoras-granos.html", palabras: ["elevadora de granos", "elevadoras de granos", "elevadora", "elevadoras"] },
+                { pagina: "fertilizadoras.html", palabras: ["fertilizadora", "fertilizadoras"] },
+                { pagina: "moledoras.html", palabras: ["moledora", "moledoras"] },
+                { pagina: "picadoras.html", palabras: ["picadora", "picadoras"] },
+                { pagina: "rotoenfardadoras.html", palabras: ["rotoenfardadora", "rotoenfardadoras", "enfardadora", "enfardadoras"] },
+                { pagina: "sembradoras.html", palabras: ["sembradora", "sembradoras"] },
+                { pagina: "vehiculos.html", palabras: ["vehiculo", "vehiculos", "auto", "autos", "camioneta", "camionetas"] }
+            ];
 
-            if (
-                busqueda === "tractor" ||
-                busqueda === "tractores"
-            ) {
-
-                window.location.href = "tractores.html";
-
-                return;
+            // Primero prioriza coincidencias completas de categoría;
+            // después acepta que el término aparezca dentro de la búsqueda.
+            for (const categoria of categoriasBusqueda) {
+                if (categoria.palabras.some(palabra => busqueda === palabra)) {
+                    window.location.href = categoria.pagina;
+                    return;
+                }
             }
 
-
-            /* CAMIONES */
-
-            if (
-                busqueda === "camion" ||
-                busqueda === "camiones" ||
-                busqueda === "camión"
-            ) {
-
-                window.location.href = "camiones.html";
-
-                return;
+            for (const categoria of categoriasBusqueda) {
+                if (categoria.palabras.some(palabra => busqueda.includes(palabra))) {
+                    window.location.href = categoria.pagina;
+                    return;
+                }
             }
 
-
-            /* ACOPLADOS */
-
-            if (
-                busqueda === "acoplado" ||
-                busqueda === "acoplados"
-            ) {
-
-                window.location.href = "acoplados.html";
-
-                return;
-            }
-
-
-            /* TOLVAS */
-
-if (
-    busqueda === "tolva" ||
-    busqueda === "tolvas"
-) {
-    window.location.href = "tolvas.html";
-    return;
-}
-
-/* MIXERS */
-
-if (
-    busqueda === "mixer" ||
-    busqueda === "mixers"
-) {
-    window.location.href = "mixers.html";
-    return;
-}
-
-
-            /* MAQUINARIA VIAL */
-
-            if (
-                busqueda === "vial" ||
-                busqueda === "excavadora" ||
-                busqueda === "excavadoras" ||
-                busqueda === "motoniveladora" ||
-                busqueda === "motoniveladoras" ||
-                busqueda === "autoelevador" ||
-                busqueda === "autoelevadores" ||
-                busqueda === "minicargadora" ||
-                busqueda === "minicargadoras" ||
-                busqueda === "pala cargadora" ||
-                busqueda === "terminadora de asfalto"
-            ) {
-
-                window.location.href = "vial.html";
-
-                return;
-            }
-
+            // Si no coincide con ninguna categoría, no redirige a una sección incorrecta.
         });
-
 
     /* =================================
        ANIMACIONES AL HACER SCROLL

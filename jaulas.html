@@ -71,6 +71,77 @@
                 height: 230px;
             }
         }
+    
+        /* Tarjeta de consulta de jaulas */
+        .consulta-jaulas-card {
+            box-sizing: border-box;
+            min-height: 420px;
+            padding: 38px 30px;
+            border: 1px solid #dce6e1;
+            border-radius: 14px;
+            background: #f5f8f6;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #243b34;
+        }
+
+        .consulta-jaulas-icono {
+            width: 66px;
+            height: 66px;
+            margin-bottom: 18px;
+            border-radius: 50%;
+            background: #e4f0eb;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 29px;
+        }
+
+        .consulta-jaulas-card h3 {
+            margin: 0 0 12px;
+            color: #111c19;
+            font-size: 25px;
+            line-height: 1.2;
+            font-weight: 750;
+        }
+
+        .consulta-jaulas-card p {
+            max-width: 430px;
+            margin: 0 0 26px;
+            color: #68736f;
+            font-size: 15px;
+            line-height: 1.65;
+        }
+
+        .consulta-jaulas-boton {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 14px;
+            min-height: 48px;
+            padding: 0 24px;
+            border-radius: 7px;
+            background: #16847f;
+            color: #fff !important;
+            font-size: 14px;
+            font-weight: 700;
+            text-decoration: none !important;
+            transition: background .2s ease, transform .2s ease;
+        }
+
+        .consulta-jaulas-boton:hover {
+            background: #116e69;
+            transform: translateY(-1px);
+        }
+
+        @media (max-width: 640px) {
+            .consulta-jaulas-card { min-height: 360px; padding: 32px 22px; }
+            .consulta-jaulas-card h3 { font-size: 22px; }
+        }
+
     </style>
 <link rel="icon" type="image/png" href="Imagenes/favicon.png">
 
@@ -137,6 +208,32 @@
                         </a>
                     </div>
                 </article>
+
+                <article class="maquina-card jaula-card" role="link" tabindex="0" style="cursor: pointer;" onclick="if(!event.target.closest('a,button')) window.location.href='jaula-doble-piso-2015.html'" onkeydown="if((event.key==='Enter'||event.key===' ') && event.target===this){event.preventDefault();window.location.href='jaula-doble-piso-2015.html'}">
+                    <div class="maquina-imagen">
+                        <img src="Imagenes/jaulas/jaula-doble-piso-2015/jaula-doble-piso-2015-10.jpg"
+                             alt="Jaula ganadera doble piso año 2015, vista exterior"
+                             loading="lazy">
+                    </div>
+                    <div class="maquina-info">
+                        <span class="maquina-tipo">JAULA GANADERA · DOBLE PISO</span>
+                        <h3>Jaula ganadera doble piso</h3>
+                        <p>Año 2015 · Largo 15,50 m · Altura 1,50 m / cogote 1,20 m.</p>
+                        <p class="precio-maquina">$65.000.000</p>
+                        <a href="jaula-doble-piso-2015.html" class="boton-consultar">
+                            Ver detalles <span>→</span>
+                        </a>
+                    </div>
+                </article>
+
+                <div class="consulta-jaulas-card">
+                    <div class="consulta-jaulas-icono" aria-hidden="true">🚜</div>
+                    <h3>¿Buscás jaulas?</h3>
+                    <p>Puede que tengamos opciones que todavía no publicamos en la web. Consultanos por disponibilidad y te ayudamos a encontrar lo que necesitás.</p>
+                    <a class="consulta-jaulas-boton" href="https://wa.me/5492392407678?text=Hola%20Maquinarias%20Troya%2C%20estoy%20buscando%20jaulas%20y%20quisiera%20consultar%20por%20disponibilidad." target="_blank" rel="noopener noreferrer">
+                        Consultar por WhatsApp <span aria-hidden="true">→</span>
+                    </a>
+                </div>
             </div>
         </section>
     </main>

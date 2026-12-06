@@ -179,7 +179,111 @@
             }
         }
     </style>
-<link rel="icon" type="image/png" href="Imagenes/favicon.png">
+
+<style>
+/* Distintivo de venta concretada en el catálogo de camiones */
+.tarjeta-camion-vendido { border: 1.5px solid #a52d32 !important; }
+.tarjeta-camion-vendido .tarjeta-camion-imagen { position: relative; overflow: hidden; }
+.tarjeta-camion-vendido .tarjeta-camion-imagen::after {
+    content: ""; position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(10,20,17,.04), rgba(10,20,17,.18));
+    pointer-events: none;
+}
+.etiqueta-vendido {
+    position: absolute; z-index: 2; left: 18px; top: 50%;
+    transform: translateY(-50%) rotate(-7deg);
+    padding: 9px 22px; border-radius: 999px;
+    background: #8f171b; color: #fff;
+    font-size: 17px; font-weight: 900; letter-spacing: .07em;
+    box-shadow: 0 4px 14px rgba(0,0,0,.24);
+}
+.tarjeta-camion-vendido .tarjeta-camion-precio {
+    display: block; margin: 12px 0 10px; padding: 10px 12px;
+    border-radius: 8px; background: #fbe3e0; color: #972326;
+    font-size: 14px; font-weight: 900; text-transform: uppercase;
+}
+.tarjeta-camion-vendido .boton-ficha-camion {
+    background: #f0f2f1 !important; color: #173b32 !important;
+    border: 1px solid #cbd8d2;
+}
+</style>
+
+
+<style>
+/* Tarjeta de consulta reutilizada en todas las categorías con unidades publicadas */
+.grid-maquinas,
+.jaulas-grid,
+.grilla-embolsadoras,
+.grilla-camiones {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+    gap: 24px;
+    align-items: stretch;
+}
+.consulta-categoria-card {
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 100%;
+    padding: 38px 30px;
+    border: 1px solid #dce6e1;
+    border-radius: 14px;
+    background: #f5f8f6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #243b34;
+}
+.consulta-categoria-icono {
+    width: 66px;
+    height: 66px;
+    margin-bottom: 18px;
+    border-radius: 50%;
+    background: #e4f0eb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 29px;
+}
+.consulta-categoria-card h3 {
+    margin: 0 0 12px;
+    color: #111c19;
+    font-size: 25px;
+    line-height: 1.2;
+    font-weight: 750;
+}
+.consulta-categoria-card p {
+    max-width: 430px;
+    margin: 0 0 26px;
+    color: #68736f;
+    font-size: 15px;
+    line-height: 1.65;
+}
+.consulta-categoria-boton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    min-height: 48px;
+    padding: 0 24px;
+    border-radius: 7px;
+    background: #16847f;
+    color: #fff !important;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none !important;
+    transition: background .2s ease, transform .2s ease;
+}
+.consulta-categoria-boton:hover {
+    background: #116e69;
+    transform: translateY(-1px);
+}
+@media (max-width: 640px) {
+    .consulta-categoria-card { padding: 32px 22px; }
+    .consulta-categoria-card h3 { font-size: 22px; }
+}
+</style>
 
 </head>
 
@@ -217,14 +321,14 @@
         <div class="categoria-portada-contenido">
             <span>MAQUINARIAS TROYA</span>
             <h1>Camiones en venta</h1>
-            <p>Encontrá camiones y conjuntos con acoplado disponibles.</p>
+            <p>Conocé nuestras unidades disponibles y operaciones realizadas.</p>
         </div>
     </section>
 
     <section class="catalogo-camiones">
         <div class="catalogo-intro">
             <span>NUESTRO CATÁLOGO</span>
-            <h1>Camiones disponibles</h1>
+            <h1>Camiones disponibles y vendidos</h1>
             <p>
                 Explorá las unidades publicadas y entrá en cada ficha
                 para ver las fotografías, características y condiciones.
@@ -232,13 +336,13 @@
         </div>
 
         <p class="catalogo-contador">
-             3 unidades publicadas
+             3 unidades en nuestro catálogo
         </p>
 
         <div class="grilla-camiones">
 
             <!-- FORD CARGO CON ACOPLADO -->
-            <article class="tarjeta-camion" role="link" tabindex="0" style="cursor: pointer;" onclick="if(!event.target.closest('a,button')) window.location.href='ford-cargo-1722.html'" onkeydown="if((event.key==='Enter'||event.key===' ') && event.target===this){event.preventDefault();window.location.href='ford-cargo-1722.html'}">
+            <article class="tarjeta-camion tarjeta-camion-vendido" role="link" tabindex="0" style="cursor: pointer;" onclick="if(!event.target.closest('a,button')) window.location.href='ford-cargo-1722.html'" onkeydown="if((event.key==='Enter'||event.key===' ') && event.target===this){event.preventDefault();window.location.href='ford-cargo-1722.html'}">
                 <div class="tarjeta-camion-imagen">
                     <img
                         src="Imagenes/camion-ford-1722e-1.jpg"
@@ -246,6 +350,7 @@
                         loading="lazy"
                     >
                     <span class="etiqueta-camion">Camión + acoplado</span>
+                    <span class="etiqueta-vendido">✓ VENDIDO</span>
                 </div>
 
                 <div class="tarjeta-camion-contenido">
@@ -256,9 +361,7 @@
                         Acoplado Helvética año 1998.
                     </p>
 
-                    <p class="tarjeta-camion-precio">
-                        $70.000.000
-                    </p>
+                    <p class="tarjeta-camion-precio">✓ UNIDAD VENDIDA</p>
 
                     <a
                         href="ford-cargo-1722.html"
@@ -284,7 +387,7 @@
         <h2>Ford 1729</h2>
 
         <p class="tarjeta-camion-descripcion">
-            Año 2018 · Cabina panorámica<br>
+            Año 1972 · Cabina panorámica<br>
             Automático · Motor ajustado · Equipo hidráulico.
         </p>
 
@@ -331,6 +434,17 @@
         </a>
     </div>
 </article>
+
+<div class="consulta-categoria-card">
+    <div class="consulta-categoria-icono" aria-hidden="true">🚜</div>
+    <h3>¿Buscás camiones?</h3>
+    <p>Puede que tengamos opciones que todavía no publicamos en la web. Consultanos por disponibilidad y te ayudamos a encontrar lo que necesitás.</p>
+    <a class="consulta-categoria-boton" href="https://wa.me/5492392407678?text=Hola%20Maquinarias%20Troya%2C%20estoy%20buscando%20camiones%20y%20quisiera%20consultar%20por%20disponibilidad." target="_blank" rel="noopener noreferrer">
+        Consultar por WhatsApp <span aria-hidden="true">→</span>
+    </a>
+</div>
+
+
 
 
         </div>

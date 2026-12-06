@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jaula ganadera doble piso 2015 | Maquinarias Troya</title>
+    <meta name="description" content="Jaula ganadera doble piso año 2015, 15,50 metros, reparada a nueva sin uso. Consultá en Maquinarias Troya.">
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="icon" type="image/png" href="Imagenes/favicon.png">
+
+    <style>
+        .ford-ficha { max-width: 1250px; margin: auto; padding: 40px 25px 70px; }
+        .ford-volver { display: inline-block; margin-bottom: 24px; color: #197e7a; font-weight: 700; text-decoration: none; }
+        .ford-grid { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(300px, .8fr); gap: 35px; align-items: start; }
+        .ford-foto-principal { width: 100%; height: 440px; object-fit: contain; background: #eef1ef; border-radius: 10px; cursor: zoom-in; }
+        .ford-miniaturas { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-top: 12px; }
+        .ford-miniaturas button { height: 85px; padding: 0; overflow: hidden; border: 2px solid transparent; border-radius: 6px; cursor: pointer; background: #eef1ef; }
+        .ford-miniaturas button.activa { border-color: #197e7a; }
+        .ford-miniaturas img { width: 100%; height: 100%; object-fit: cover; }
+        .ford-etiqueta { display: inline-block; padding: 7px 11px; border-radius: 4px; background: #e8f3ef; color: #167b6e; font-size: 11px; font-weight: 800; letter-spacing: 1px; }
+        .ford-datos h1 { margin: 14px 0 12px; color: #17201c; font-size: 36px; line-height: 1.15; }
+        .ford-subtitulo { color: #69736f; font-size: 14px; line-height: 1.7; }
+        .ford-precio { margin: 24px 0; padding: 20px 0; border-top: 1px solid #e2e7e5; border-bottom: 1px solid #e2e7e5; }
+        .ford-precio small { display: block; margin-bottom: 7px; color: #7b8581; font-size: 11px; font-weight: 700; text-transform: uppercase; }
+        .ford-precio strong { color: #102c25; font-size: 32px; }
+        .ford-boton { display: flex; justify-content: center; gap: 10px; padding: 16px; border-radius: 7px; background: #168454; color: white; font-weight: 800; text-decoration: none; }
+        .ford-boton:hover { background: #106b43; }
+        .aviso-stock { margin-top: 15px; padding: 18px 20px; background: #edf7f3; border-left: 5px solid #16875b; border-radius: 7px; color: #252b2d; line-height: 1.7; }
+        .aviso-stock-titulo { margin-bottom: 6px; font-size: 16px; font-weight: 700; }
+        .aviso-stock p { margin: 0; font-size: 14px; }
+        .aviso-stock-ubicacion { margin: 10px 0 0; color: #737b7d; font-size: 11px; text-align: center; }
+        .ford-caracteristicas { margin-top: 45px; }
+        .ford-tabla { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+        .ford-panel { padding: 22px; border: 1px solid #e2e7e5; border-radius: 10px; }
+        .ford-panel h2 { color: #167b6e; font-size: 14px; }
+        .ford-fila { display: flex; justify-content: space-between; gap: 15px; padding: 12px 0; border-bottom: 1px solid #edf0ee; font-size: 13px; }
+        .ford-fila:last-child { border-bottom: none; }
+        .ford-fila span { color: #69736f; }
+        .ford-fila strong { text-align: right; }
+        @media (max-width: 850px) { .ford-grid { grid-template-columns: 1fr; } .ford-foto-principal { height: 360px; } }
+        @media (max-width: 520px) { .ford-ficha { padding: 30px 16px 50px; } .ford-foto-principal { height: 270px; } .ford-miniaturas button { height: 65px; } .ford-datos h1 { font-size: 30px; } .ford-tabla { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body class="pagina-categoria">
+<header>
+    <nav class="encabezado">
+        <button class="boton-menu" type="button" onclick="abrirMenu()" aria-label="Abrir menú">☰</button>
+        <a href="index.html" class="logo-encabezado"><img src="Imagenes/portada.png" alt="Maquinarias Troya"></a>
+        <div class="menu-desktop">
+            <a href="index.html">Inicio</a><a href="index.html#nosotros">Sobre nosotros</a><a href="index.html#maquinaria" class="activo">Maquinaria</a><a href="index.html#contacto">Contacto</a>
+        </div>
+        <div class="fondo-menu" onclick="cerrarMenu()"></div>
+        <div class="menu-lateral">
+            <button class="cerrar-menu" type="button" onclick="cerrarMenu()" aria-label="Cerrar menú">✕</button>
+            <a href="index.html" onclick="cerrarMenu()">Inicio</a><a href="index.html#nosotros" onclick="cerrarMenu()">Sobre nosotros</a><a href="jaulas.html" onclick="cerrarMenu()">Jaulas</a><a href="index.html#contacto" onclick="cerrarMenu()">Contacto</a>
+        </div>
+    </nav>
+</header>
+<main>
+    <section class="categoria-portada"><div class="categoria-portada-contenido"><span>MAQUINARIAS TROYA</span><h1>Jaulas</h1><p>Equipos para transporte de hacienda.</p></div></section>
+    <section class="ford-ficha">
+        <a href="jaulas.html" class="ford-volver">← Volver a jaulas</a>
+        <div class="ford-grid">
+            <div>
+                <img id="fordFotoPrincipal" class="ford-foto-principal" src="Imagenes/jaulas/jaula-doble-piso-2015/jaula-doble-piso-2015-10.jpg" alt="Jaula ganadera doble piso 2015, vista exterior" onclick="abrirFoto()">
+                <div class="ford-miniaturas">
+                    <button onclick="cambiarFoto(1, this)" aria-label="Ver foto 1"><img src="Imagenes/jaulas/jaula-doble-piso-2015/jaula-doble-piso-2015-1.jpg" alt="Jaula doble piso 2015, foto 1"></button>
+                    <button onclick="cambiarFoto(2, this)" aria-label="Ver foto 2"><img src="Imagenes/jaulas/jaula-doble-piso-2015/jaula-doble-piso-2015-2.jpg" alt="Jaula doble piso 2015, foto 2"></button>
+                    <button onclick="cambiarFoto(3, this)" aria-label="Ver foto 3"><img src="Imagenes/jaulas/jaula-doble-piso-2015/jaula-doble-piso-2015-3.jpg" alt="Jaula doble piso 2015, foto 3"></button>
+                    <button onclick="cambiarFoto(4, this)" aria-label="Ver foto 4"><img src="Imagenes/jaulas/jaula-doble-piso-2015/jaula-doble-piso-2015-4.jpg" alt="Jaula doble piso 2015, foto 4"></button>
+                    <button onclick="cambiarFoto(5, this)" aria-label="Ver foto 5"><img src="Imagenes/jaulas/jaula-doble-piso-2015/jaula-doble-piso-2015-5.jpg" alt="Jaula doble piso 2015, foto 5"></button>
+                    <button onclick="cambiarFoto(6, this)" aria-label="Ver foto 6"><img src="Imagenes/jaulas/jaula-doble-piso-2015/jaula-doble-piso-2015-6.jpg" alt="Jaula doble piso 2015, foto 6"></button>
+                    <button onclick="cambiarFoto(7, this)" aria-label="Ver foto 7"><img src="Imagenes/jaulas/jaula-doble-piso-2015/jaula-doble-piso-2015-7.jpg" alt="Jaula doble piso 2015, foto 7"></button>
+                    <button onclick="cambiarFoto(8, this)" aria-label="Ver foto 8"><img src="Imagenes/jaulas/jaula-doble-piso-2015/jaula-doble-piso-2015-8.jpg" alt="Jaula doble piso 2015, foto 8"></button>
+                    <button onclick="cambiarFoto(9, this)" aria-label="Ver foto 9"><img src="Imagenes/jaulas/jaula-doble-piso-2015/jaula-doble-piso-2015-9.jpg" alt="Jaula doble piso 2015, foto 9"></button>
+                    <button class="activa" onclick="cambiarFoto(10, this)" aria-label="Ver foto 10"><img src="Imagenes/jaulas/jaula-doble-piso-2015/jaula-doble-piso-2015-10.jpg" alt="Jaula doble piso 2015, foto 10"></button>
+                    <button onclick="cambiarFoto(11, this)" aria-label="Ver foto 11"><img src="Imagenes/jaulas/jaula-doble-piso-2015/jaula-doble-piso-2015-11.jpg" alt="Jaula doble piso 2015, foto 11"></button>
+                </div>
+            </div>
+            <div class="ford-datos">
+                <span class="ford-etiqueta">JAULA GANADERA · DOBLE PISO</span>
+                <h1>Jaula ganadera doble piso</h1>
+                <p class="ford-subtitulo">Jaula doble piso año 2015, de 15,50 metros. Reparada a nueva, sin uso, con instalación de luces nuevas y Vigía completo.</p>
+                <div class="ford-precio"><small>Precio de la unidad</small><strong>$65.000.000</strong><p>Consultá para ampliar detalles y coordinar una visita.</p></div>
+                <a class="ford-boton" href="https://wa.me/5492392407678?text=Hola%20Maquinarias%20Troya%2C%20consulto%20por%20la%20jaula%20ganadera%20doble%20piso%20a%C3%B1o%202015." target="_blank" rel="noopener noreferrer">Consultar por WhatsApp →</a>
+                <div class="aviso-stock"><div class="aviso-stock-titulo">Estado y equipamiento</div><p>Reparada a nueva, sin uso. Instalación de luces nuevas, 13 cubiertas usadas en buen estado y Vigía completo.</p></div>
+                <p class="aviso-stock-ubicacion">Maquinarias Troya · 30 de Agosto, Buenos Aires</p>
+            </div>
+        </div>
+        <section class="ford-caracteristicas">
+            <h2>Características de la jaula</h2>
+            <p>Consultá para ampliar detalles y coordinar una visita.</p>
+            <div class="ford-tabla">
+                <div class="ford-panel"><h2>DATOS DE LA JAULA</h2>
+                    <div class="ford-fila"><span>Año</span><strong>2015</strong></div>
+                    <div class="ford-fila"><span>Tipo</span><strong>Jaula ganadera doble piso</strong></div>
+                    <div class="ford-fila"><span>Largo</span><strong>15,50 m</strong></div>
+                    <div class="ford-fila"><span>Altura</span><strong>1,50 m</strong></div>
+                    <div class="ford-fila"><span>Cogote</span><strong>1,20 m</strong></div>
+                    <div class="ford-fila"><span>Funcionamiento</span><strong>Jala sola y bruza</strong></div>
+                </div>
+                <div class="ford-panel"><h2>ESTADO Y EQUIPAMIENTO</h2>
+                    <div class="ford-fila"><span>Estado</span><strong>Reparada a nueva, sin uso</strong></div>
+                    <div class="ford-fila"><span>Luces</span><strong>Instalación nueva</strong></div>
+                    <div class="ford-fila"><span>Cubiertas</span><strong>13 usadas en buen estado</strong></div>
+                    <div class="ford-fila"><span>Vigía</span><strong>Completo</strong></div>
+                    <div class="ford-fila"><span>Precio</span><strong>$65.000.000</strong></div>
+                </div>
+            </div>
+        </section>
+    </section>
+</main>
+<footer id="contacto"><div class="footer-contenido">
+    <div class="footer-marca"><img src="Imagenes/portada.png" alt="Maquinarias Troya"><p>Compra, venta y reparación de maquinaria agrícola, vial y camiones.</p></div>
+    <div class="footer-links"><a href="index.html">Inicio</a><a href="index.html#nosotros">Sobre nosotros</a><a href="index.html#maquinaria">Maquinaria</a><a href="index.html#contacto">Contacto</a></div>
+    <div class="footer-contacto"><p>📍 30 de Agosto, Buenos Aires</p><p>📞 02392 407678</p><a href="https://www.instagram.com/maquinariastroya/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.facebook.com/bartolo.troya" target="_blank" rel="noopener noreferrer">Facebook</a></div>
+</div><div class="footer-bottom"><span>© 2026 Maquinarias Troya. Todos los derechos reservados.</span><span>Maquinaria agrícola, vial y camiones.</span></div></footer>
+<div id="fordVisor" style="display:none; position:fixed; inset:0; z-index:99999; background:rgba(0,0,0,.92); justify-content:center; align-items:center; padding:20px;" onclick="cerrarFoto()">
+    <button type="button" onclick="cerrarFoto()" style="position:absolute; top:15px; right:25px; color:white; background:transparent; border:0; font-size:42px; cursor:pointer;" aria-label="Cerrar imagen">×</button>
+    <img id="fordFotoAmpliada" src="" alt="Foto ampliada de la jaula ganadera doble piso 2015" style="max-width:95%; max-height:90vh; object-fit:contain;">
+</div>
+<script>
+    const fotosJaula = Array.from({length: 11}, (_, i) => `Imagenes/jaulas/jaula-doble-piso-2015/jaula-doble-piso-2015-${i + 1}.jpg`);
+    function abrirMenu() { document.body.classList.add("menu-abierto"); }
+    function cerrarMenu() { document.body.classList.remove("menu-abierto"); }
+    function cambiarFoto(numero, boton) {
+        document.getElementById("fordFotoPrincipal").src = fotosJaula[numero - 1];
+        document.querySelectorAll(".ford-miniaturas button").forEach(item => item.classList.remove("activa"));
+        boton.classList.add("activa");
+    }
+    function abrirFoto() {
+        document.getElementById("fordFotoAmpliada").src = document.getElementById("fordFotoPrincipal").src;
+        document.getElementById("fordVisor").style.display = "flex";
+        document.body.style.overflow = "hidden";
+    }
+    function cerrarFoto() { document.getElementById("fordVisor").style.display = "none"; document.body.style.overflow = ""; }
+    document.addEventListener("keydown", event => { if (event.key === "Escape") { cerrarFoto(); cerrarMenu(); } });
+</script>
+</body>
+</html>
